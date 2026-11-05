@@ -1,0 +1,2 @@
+model,test_accuracy,test_macro_f1,test_wells,test_samples
+Selected random forest,0.7311915050440826,0.37519541031510395,20,246923

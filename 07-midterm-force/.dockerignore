@@ -1,0 +1,11 @@
+data/
+.ipynb_checkpoints/
+.venv/
+.git/
+__pycache__/
+*.ipynb
+service.log
+artifacts/reproduced/
+artifacts/decision_tree.joblib
+artifacts/logistic_regression.joblib
+artifacts/random_forest.joblib

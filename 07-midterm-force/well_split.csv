@@ -1,0 +1,99 @@
+WELL,partition
+25/8-7,training
+16/10-3,training
+32/2-1,training
+25/5-1,training
+25/11-15,training
+35/11-10,training
+25/3-1,training
+31/6-5,training
+16/4-1,training
+25/2-7,training
+16/1-2,training
+16/8-1,training
+30/3-3,training
+16/10-5,training
+34/8-3,training
+16/10-2,training
+35/11-1,training
+26/4-1,training
+35/11-7,training
+33/5-2,training
+7/1-2 S,training
+31/6-8,training
+31/2-7,training
+31/4-10,training
+34/12-1,training
+31/3-1,training
+34/2-4,training
+34/10-21,training
+36/7-3,training
+34/8-7 R,training
+31/2-1,training
+33/9-1,training
+31/3-3,training
+35/11-6,training
+33/6-3 S,training
+25/7-2,training
+7/1-1,training
+33/9-17,training
+34/10-35,training
+35/9-10 S,training
+29/6-1,training
+25/6-1,training
+15/9-15,training
+31/5-4 S,training
+25/11-5,training
+15/9-17,training
+25/2-14,training
+35/3-7 S,training
+35/8-4,training
+34/7-21,training
+35/12-1,training
+35/11-13,training
+25/11-19 S,training
+34/10-19,training
+34/5-1 S,training
+16/5-3,training
+35/9-2,training
+31/4-5,training
+35/11-15 S,validation
+34/8-1,validation
+30/6-5,validation
+34/11-2 S,validation
+34/5-1 A,validation
+35/9-6 S,validation
+35/9-5,validation
+34/4-10 R,validation
+17/11-1,validation
+31/2-9,validation
+16/7-4,validation
+25/5-4,validation
+25/6-3,validation
+34/3-1 A,validation
+35/8-6 S,validation
+31/3-4,validation
+31/2-19 S,validation
+31/2-8,validation
+16/2-16,validation
+16/7-5,validation
+34/7-20,test
+25/2-13 T4,test
+16/1-6 A,test
+16/11-1 ST3,test
+35/11-12,test
+31/3-2,test
+25/9-1,test
+35/11-11,test
+34/7-13,test
+34/11-1,test
+25/8-5 S,test
+15/9-13,test
+25/4-5,test
+25/6-2,test
+16/10-1,test
+16/2-11 A,test
+16/2-6,test
+30/3-5 S,test
+34/10-33,test
+35/4-1,test
